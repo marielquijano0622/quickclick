@@ -1,2 +1,0 @@
-# quickclick
-encode and earn
